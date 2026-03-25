@@ -1,0 +1,934 @@
+{
+  "levels": {
+    "1": {
+      "title": "Level 1",
+      "label": "Stig 1 - mjög auðvelt",
+      "pairs": [
+        {
+          "text": "Á",
+          "audio": "Á.mp3"
+        },
+        {
+          "text": "Bak",
+          "audio": "Bak.mp3"
+        },
+        {
+          "text": "Bíl",
+          "audio": "Bíl.mp3"
+        },
+        {
+          "text": "Bíó",
+          "audio": "Bíó.mp3"
+        },
+        {
+          "text": "Blá",
+          "audio": "Blá.mp3"
+        },
+        {
+          "text": "Blær",
+          "audio": "Blær.mp3"
+        },
+        {
+          "text": "Bor",
+          "audio": "Bor.mp3"
+        },
+        {
+          "text": "Bók",
+          "audio": "Bók.mp3"
+        },
+        {
+          "text": "Brá",
+          "audio": "Brá.mp3"
+        },
+        {
+          "text": "Drep",
+          "audio": "Drep.mp3"
+        },
+        {
+          "text": "Ég",
+          "audio": "Ég.mp3"
+        },
+        {
+          "text": "Fag",
+          "audio": "Fag.mp3"
+        },
+        {
+          "text": "Far",
+          "audio": "Far.mp3"
+        },
+        {
+          "text": "Fer",
+          "audio": "Fer.mp3"
+        },
+        {
+          "text": "Fisk",
+          "audio": "Fisk.mp3"
+        },
+        {
+          "text": "Fót",
+          "audio": "Fót.mp3"
+        },
+        {
+          "text": "Föt",
+          "audio": "Föt.mp3"
+        },
+        {
+          "text": "Gat",
+          "audio": "Gat.mp3"
+        },
+        {
+          "text": "Glöð",
+          "audio": "Glöð.mp3"
+        },
+        {
+          "text": "Gul",
+          "audio": "Gul.mp3"
+        },
+        {
+          "text": "Ský",
+          "audio": "Ský.mp3"
+        },
+        {
+          "text": "Sjá",
+          "audio": "Sjá.mp3"
+        },
+        {
+          "text": "Sár",
+          "audio": "Sár.mp3"
+        },
+        {
+          "text": "Og",
+          "audio": "Og.mp3"
+        },
+        {
+          "text": "Mál",
+          "audio": "Mál.mp3"
+        },
+        {
+          "text": "Mát",
+          "audio": "Mát.mp3"
+        },
+        {
+          "text": "Ljós",
+          "audio": "Ljós.mp3"
+        },
+        {
+          "text": "Lán",
+          "audio": "Lán.mp3"
+        },
+        {
+          "text": "Kött",
+          "audio": "Kött.mp3"
+        }
+      ]
+    },
+    "2": {
+      "title": "Level 2",
+      "label": "Stig 2 - auðvelt",
+      "pairs": [
+        {
+          "text": "Epli",
+          "audio": "Epli.mp3"
+        },
+        {
+          "text": "Banani",
+          "audio": "Banani.mp3"
+        },
+        {
+          "text": "Köttur",
+          "audio": "Köttur.mp3"
+        },
+        {
+          "text": "Hundur",
+          "audio": "Hundur.mp3"
+        },
+        {
+          "text": "Fíll",
+          "audio": "Fíll.mp3"
+        },
+        {
+          "text": "Blóm",
+          "audio": "Blóm.mp3"
+        },
+        {
+          "text": "Tré",
+          "audio": "Tré.mp3"
+        },
+        {
+          "text": "Vatn",
+          "audio": "Vatn.mp3"
+        },
+        {
+          "text": "Himinn",
+          "audio": "Himinn.mp3"
+        },
+        {
+          "text": "Fugl",
+          "audio": "Fugl.mp3"
+        },
+        {
+          "text": "Hús",
+          "audio": "Hús.mp3"
+        },
+        {
+          "text": "Bíll",
+          "audio": "Bíll.mp3"
+        },
+        {
+          "text": "Stóll",
+          "audio": "Stóll.mp3"
+        },
+        {
+          "text": "Penni",
+          "audio": "Penni.mp3"
+        },
+        {
+          "text": "Hjól",
+          "audio": "Hjól.mp3"
+        },
+        {
+          "text": "Kross",
+          "audio": "Kross.mp3"
+        },
+        {
+          "text": "Bolti",
+          "audio": "Bolti.mp3"
+        },
+        {
+          "text": "Klukka",
+          "audio": "Klukka.mp3"
+        },
+        {
+          "text": "Skór",
+          "audio": "Skór.mp3"
+        },
+        {
+          "text": "Gluggi",
+          "audio": "Gluggi.mp3"
+        },
+        {
+          "text": "Húsdýr",
+          "audio": "Húsdýr.mp3"
+        },
+        {
+          "text": "Kökur",
+          "audio": "Kökur.mp3"
+        },
+        {
+          "text": "Nammi",
+          "audio": "Nammi.mp3"
+        },
+        {
+          "text": "Bók",
+          "audio": "Bók.mp3"
+        },
+        {
+          "text": "Speki",
+          "audio": "Speki.mp3"
+        },
+        {
+          "text": "Skóli",
+          "audio": "Skóli.mp3"
+        },
+        {
+          "text": "Bekkur",
+          "audio": "Bekkur.mp3"
+        },
+        {
+          "text": "Búð",
+          "audio": "Búð.mp3"
+        },
+        {
+          "text": "Pítsa",
+          "audio": "Pítsa.mp3"
+        },
+        {
+          "text": "Mús",
+          "audio": "Mús.mp3"
+        },
+        {
+          "text": "Leikur",
+          "audio": "Leikur.mp3"
+        },
+        {
+          "text": "Poki",
+          "audio": "Poki.mp3"
+        },
+        {
+          "text": "Taska",
+          "audio": "Taska.mp3"
+        },
+        {
+          "text": "Blað",
+          "audio": "Blað.mp3"
+        },
+        {
+          "text": "Bogi",
+          "audio": "Bogi.mp3"
+        },
+        {
+          "text": "Bangsi",
+          "audio": "Bangsi.mp3"
+        },
+        {
+          "text": "Kassi",
+          "audio": "Kassi.mp3"
+        },
+        {
+          "text": "Lítill",
+          "audio": "Lítill.mp3"
+        },
+        {
+          "text": "Stór",
+          "audio": "Stór.mp3"
+        },
+        {
+          "text": "Froskur",
+          "audio": "Froskur.mp3"
+        },
+        {
+          "text": "Fiskur",
+          "audio": "Fiskur.mp3"
+        },
+        {
+          "text": "Skápur",
+          "audio": "Skápur.mp3"
+        },
+        {
+          "text": "Borð",
+          "audio": "Borð.mp3"
+        },
+        {
+          "text": "Smjör",
+          "audio": "Smjör.mp3"
+        },
+        {
+          "text": "Sykur",
+          "audio": "Sykur.mp3"
+        }
+      ]
+    },
+    "3": {
+      "title": "Level 3",
+      "label": "Stig 3 - miðlungs",
+      "pairs": [
+        {
+          "text": "gíraffi",
+          "audio": "gíraffi.mp3"
+        },
+        {
+          "text": "þyrla",
+          "audio": "þyrla.mp3"
+        },
+        {
+          "text": "sælgæti",
+          "audio": "sælgæti.mp3"
+        },
+        {
+          "text": "gleraugun",
+          "audio": "gleraugun.mp3"
+        },
+        {
+          "text": "kengúra",
+          "audio": "kengúra.mp3"
+        },
+        {
+          "text": "grunnskóli",
+          "audio": "grunnskóli.mp3"
+        },
+        {
+          "text": "tölva",
+          "audio": "tölva.mp3"
+        },
+        {
+          "text": "blýantur",
+          "audio": "blýantur.mp3"
+        },
+        {
+          "text": "mörgæs",
+          "audio": "mörgæs.mp3"
+        },
+        {
+          "text": "borg",
+          "audio": "borg.mp3"
+        },
+        {
+          "text": "fjall",
+          "audio": "fjall.mp3"
+        },
+        {
+          "text": "skip",
+          "audio": "skip.mp3"
+        },
+        {
+          "text": "bíó",
+          "audio": "bíó.mp3"
+        },
+        {
+          "text": "sími",
+          "audio": "sími.mp3"
+        },
+        {
+          "text": "klukka",
+          "audio": "klukka.mp3"
+        },
+        {
+          "text": "bréf",
+          "audio": "bréf.mp3"
+        },
+        {
+          "text": "sól",
+          "audio": "sól.mp3"
+        },
+        {
+          "text": "stjarna",
+          "audio": "stjarna.mp3"
+        },
+        {
+          "text": "pottur",
+          "audio": "pottur.mp3"
+        },
+        {
+          "text": "álver",
+          "audio": "álver.mp3"
+        },
+        {
+          "text": "eldhús",
+          "audio": "eldhús.mp3"
+        },
+        {
+          "text": "stígvél",
+          "audio": "stígvél.mp3"
+        },
+        {
+          "text": "pönnukaka",
+          "audio": "pönnukaka.mp3"
+        },
+        {
+          "text": "snjallsími",
+          "audio": "snjallsími.mp3"
+        },
+        {
+          "text": "vélmenni",
+          "audio": "vélmenni.mp3"
+        },
+        {
+          "text": "framtíð",
+          "audio": "framtíð.mp3"
+        },
+        {
+          "text": "fjölskylda",
+          "audio": "fjölskylda.mp3"
+        },
+        {
+          "text": "dróni",
+          "audio": "dróni.mp3"
+        },
+        {
+          "text": "flugvél",
+          "audio": "flugvél.mp3"
+        },
+        {
+          "text": "maður",
+          "audio": "maður.mp3"
+        },
+        {
+          "text": "kannski",
+          "audio": "kannski.mp3"
+        },
+        {
+          "text": "smákaka",
+          "audio": "smákaka.mp3"
+        },
+        {
+          "text": "kaldur",
+          "audio": "kaldur.mp3"
+        },
+        {
+          "text": "heitt",
+          "audio": "heitt.mp3"
+        },
+        {
+          "text": "sólarljós",
+          "audio": "sólarljós.mp3"
+        },
+        {
+          "text": "tungl",
+          "audio": "tungl.mp3"
+        },
+        {
+          "text": "sólstóll",
+          "audio": "sólstóll.mp3"
+        },
+        {
+          "text": "bókstafur",
+          "audio": "bókstafur.mp3"
+        },
+        {
+          "text": "flugeldar",
+          "audio": "flugeldar.mp3"
+        },
+        {
+          "text": "brauð",
+          "audio": "brauð.mp3"
+        },
+        {
+          "text": "hlaup",
+          "audio": "hlaup.mp3"
+        },
+        {
+          "text": "samfélag",
+          "audio": "samfélag.mp3"
+        },
+        {
+          "text": "sjóræningi",
+          "audio": "sjóræningi.mp3"
+        },
+        {
+          "text": "hryllingur",
+          "audio": "hryllingur.mp3"
+        },
+        {
+          "text": "ferðalag",
+          "audio": "ferðalag.mp3"
+        },
+        {
+          "text": "kristall",
+          "audio": "kristall.mp3"
+        },
+        {
+          "text": "eyðimörk",
+          "audio": "eyðimörk.mp3"
+        },
+        {
+          "text": "ferðaklúbbur",
+          "audio": "ferðaklúbbur.mp3"
+        },
+        {
+          "text": "fótboltaleikur",
+          "audio": "fótboltaleikur.mp3"
+        },
+        {
+          "text": "fallhlíf",
+          "audio": "fallhlíf.mp3"
+        },
+        {
+          "text": "gluggatjöld",
+          "audio": "gluggatjöld.mp3"
+        },
+        {
+          "text": "ljósmyndari",
+          "audio": "ljósmyndari.mp3"
+        },
+        {
+          "text": "næturvakt",
+          "audio": "næturvakt.mp3"
+        }
+      ]
+    },
+    "4": {
+      "title": "Level 4",
+      "label": "Stig 4 - erfitt",
+      "pairs": [
+        {
+          "text": "nashyrningur",
+          "audio": "nashyrningur.mp3"
+        },
+        {
+          "text": "flóðhestur",
+          "audio": "flóðhestur.mp3"
+        },
+        {
+          "text": "alfræðiorðabók",
+          "audio": "alfræðiorðabók.mp3"
+        },
+        {
+          "text": "heimspeki",
+          "audio": "heimspeki.mp3"
+        },
+        {
+          "text": "sílófón",
+          "audio": "sílófón.mp3"
+        },
+        {
+          "text": "forritun",
+          "audio": "forritun.mp3"
+        },
+        {
+          "text": "samfélagsmiðill",
+          "audio": "samfélagsmiðill.mp3"
+        },
+        {
+          "text": "heimsspekingur",
+          "audio": "heimsspekingur.mp3"
+        },
+        {
+          "text": "uppfinningamaður",
+          "audio": "uppfinningamaður.mp3"
+        },
+        {
+          "text": "náttúrufræði",
+          "audio": "náttúrufræði.mp3"
+        },
+        {
+          "text": "tungumál",
+          "audio": "tungumál.mp3"
+        },
+        {
+          "text": "ljósmyndari",
+          "audio": "ljósmyndari.mp3"
+        },
+        {
+          "text": "landafræði",
+          "audio": "landafræði.mp3"
+        },
+        {
+          "text": "verkfræðingur",
+          "audio": "verkfræðingur.mp3"
+        },
+        {
+          "text": "rafmagn",
+          "audio": "rafmagn.mp3"
+        },
+        {
+          "text": "stjórnmálafræðingur",
+          "audio": "stjórnmálafræðingur.mp3"
+        },
+        {
+          "text": "jarðskjálftafræði",
+          "audio": "jarðskjálftafræði.mp3"
+        },
+        {
+          "text": "eðlisfræði",
+          "audio": "eðlisfræði.mp3"
+        },
+        {
+          "text": "líkamsrækt",
+          "audio": "líkamsrækt.mp3"
+        },
+        {
+          "text": "stjórnmál",
+          "audio": "stjórnmál.mp3"
+        },
+        {
+          "text": "samskipti",
+          "audio": "samskipti.mp3"
+        },
+        {
+          "text": "alþjóðamál",
+          "audio": "alþjóðamál.mp3"
+        },
+        {
+          "text": "stjörnufræði",
+          "audio": "stjörnufræði.mp3"
+        },
+        {
+          "text": "eimreið",
+          "audio": "eimreið.mp3"
+        },
+        {
+          "text": "vatnsaflsvirkjun",
+          "audio": "vatnsaflsvirkjun.mp3"
+        },
+        {
+          "text": "lestarstöð",
+          "audio": "lestarstöð.mp3"
+        },
+        {
+          "text": "gróðurhúsalofttegundir",
+          "audio": "gróðurhúsalofttegundir.mp3"
+        },
+        {
+          "text": "rafræn",
+          "audio": "rafræn.mp3"
+        },
+        {
+          "text": "rafhlaða",
+          "audio": "rafhlaða.mp3"
+        },
+        {
+          "text": "hringrás",
+          "audio": "hringrás.mp3"
+        },
+        {
+          "text": "rafgeymsla",
+          "audio": "rafgeymsla.mp3"
+        },
+        {
+          "text": "gróðurhús",
+          "audio": "gróðurhús.mp3"
+        },
+        {
+          "text": "gróðursetning",
+          "audio": "gróðursetning.mp3"
+        },
+        {
+          "text": "rannsóknir",
+          "audio": "rannsóknir.mp3"
+        },
+        {
+          "text": "flóðbylgja",
+          "audio": "flóðbylgja.mp3"
+        },
+        {
+          "text": "eldgos",
+          "audio": "eldgos.mp3"
+        },
+        {
+          "text": "hryggur",
+          "audio": "hryggur.mp3"
+        },
+        {
+          "text": "stjörnumerki",
+          "audio": "stjörnumerki.mp3"
+        },
+        {
+          "text": "sólkerfi",
+          "audio": "sólkerfi.mp3"
+        },
+        {
+          "text": "stjörnukort",
+          "audio": "stjörnukort.mp3"
+        },
+        {
+          "text": "byggingalist",
+          "audio": "byggingalist.mp3"
+        },
+        {
+          "text": "aflfræðingur",
+          "audio": "aflfræðingur.mp3"
+        },
+        {
+          "text": "forritunarfræði",
+          "audio": "forritunarfræði.mp3"
+        },
+        {
+          "text": "rithöfundur",
+          "audio": "rithöfundur.mp3"
+        },
+        {
+          "text": "skólastjóri",
+          "audio": "skólastjóri.mp3"
+        },
+        {
+          "text": "vélbúnaður",
+          "audio": "vélbúnaður.mp3"
+        },
+        {
+          "text": "tunglferð",
+          "audio": "tunglferð.mp3"
+        },
+        {
+          "text": "táknmálsfræðingur",
+          "audio": "táknmálsfræðingur.mp3"
+        }
+      ]
+    },
+    "5": {
+      "title": "Level 5",
+      "label": "Stig 5 - setningar",
+      "pairs": [
+        {
+          "text": "Ég á stóra bók.",
+          "audio": "S1.mp3"
+        },
+        {
+          "text": "Hundurinn er úti núna.",
+          "audio": "S2.mp3"
+        },
+        {
+          "text": "Sólin skín á himni.",
+          "audio": "S3.mp3"
+        },
+        {
+          "text": "Mamman bakar góða köku.",
+          "audio": "S4.mp3"
+        },
+        {
+          "text": "Litli fuglinn flaug hátt.",
+          "audio": "S5.mp3"
+        },
+        {
+          "text": "Hann á gula húfu.",
+          "audio": "S6.mp3"
+        },
+        {
+          "text": "Við fórum út að leika.",
+          "audio": "S7.mp3"
+        },
+        {
+          "text": "Stelpan fékk nýja peysu.",
+          "audio": "S8.mp3"
+        },
+        {
+          "text": "Fiskurinn synti í vatni.",
+          "audio": "S9.mp3"
+        },
+        {
+          "text": "Bíllinn fór mjög hratt.",
+          "audio": "S10.mp3"
+        },
+        {
+          "text": "Blómin vaxa í mold.",
+          "audio": "S11.mp3"
+        },
+        {
+          "text": "Ég keypti rauða skó.",
+          "audio": "S12.mp3"
+        },
+        {
+          "text": "Það rigndi mikið í gær.",
+          "audio": "S13.mp3"
+        },
+        {
+          "text": "Barnið drakk kalt vatn.",
+          "audio": "S14.mp3"
+        },
+        {
+          "text": "Hún sá litla mús.",
+          "audio": "S15.mp3"
+        },
+        {
+          "text": "Ég teiknaði grænt tré.",
+          "audio": "S16.mp3"
+        },
+        {
+          "text": "Krakkarnir léku sér úti.",
+          "audio": "S17.mp3"
+        },
+        {
+          "text": "Kötturinn stökk yfir grind.",
+          "audio": "S18.mp3"
+        },
+        {
+          "text": "Við sáum fallegt fjall.",
+          "audio": "S19.mp3"
+        },
+        {
+          "text": "Hesturinn hljóp í haganum.",
+          "audio": "S20.mp3"
+        },
+        {
+          "text": "Pabbi minn eldar góðan mat.",
+          "audio": "S21.mp3"
+        },
+        {
+          "text": "Það var stór snjór úti.",
+          "audio": "S22.mp3"
+        },
+        {
+          "text": "Litla húsið er blátt.",
+          "audio": "S23.mp3"
+        },
+        {
+          "text": "Ég fann fallega steina.",
+          "audio": "S24.mp3"
+        },
+        {
+          "text": "Stelpan söng ljúfa lagið.",
+          "audio": "S25.mp3"
+        },
+        {
+          "text": "Veðrið var hlýtt og gott.",
+          "audio": "S26.mp3"
+        },
+        {
+          "text": "Borðið er gamalt og stórt.",
+          "audio": "S27.mp3"
+        },
+        {
+          "text": "Hann skrifaði langa sögu.",
+          "audio": "S28.mp3"
+        },
+        {
+          "text": "Við sáum gula bátinn.",
+          "audio": "S29.mp3"
+        },
+        {
+          "text": "Fiskarnir synda í sjónum.",
+          "audio": "S30.mp3"
+        },
+        {
+          "text": "Barnið hló og klappaði.",
+          "audio": "S31.mp3"
+        },
+        {
+          "text": "Ég fékk nýja vinkonu.",
+          "audio": "S32.mp3"
+        },
+        {
+          "text": "Það var mjög kalt úti.",
+          "audio": "S33.mp3"
+        },
+        {
+          "text": "Strákurinn sparkaði í bolta.",
+          "audio": "S34.mp3"
+        },
+        {
+          "text": "Hún borðaði ferska eplið.",
+          "audio": "S35.mp3"
+        },
+        {
+          "text": "Blómin anga mjög vel.",
+          "audio": "S36.mp3"
+        },
+        {
+          "text": "Við gengum langt í dag.",
+          "audio": "S37.mp3"
+        },
+        {
+          "text": "Hundurinn gelti hátt og mikið.",
+          "audio": "S38.mp3"
+        },
+        {
+          "text": "Hann á gula regnhlíf.",
+          "audio": "S39.mp3"
+        },
+        {
+          "text": "Bókin var þykk og löng.",
+          "audio": "S40.mp3"
+        },
+        {
+          "text": "Ég sá stóran traktor.",
+          "audio": "S41.mp3"
+        },
+        {
+          "text": "Litla barnið brosir mikið.",
+          "audio": "S42.mp3"
+        },
+        {
+          "text": "Það var skemmtilegt í dag.",
+          "audio": "S43.mp3"
+        },
+        {
+          "text": "Við fórum í heita pottinn.",
+          "audio": "S44.mp3"
+        },
+        {
+          "text": "Blómin eru rauð og gul.",
+          "audio": "S45.mp3"
+        },
+        {
+          "text": "Við hittum gamla vininn.",
+          "audio": "S46.mp3"
+        },
+        {
+          "text": "Litli fuglinn syngur hátt.",
+          "audio": "S47.mp3"
+        },
+        {
+          "text": "Hún drakk mikið af mjólk.",
+          "audio": "S48.mp3"
+        },
+        {
+          "text": "Ég keypti nýja strigaskó.",
+          "audio": "S49.mp3"
+        },
+        {
+          "text": "Við borðum góða kvöldmáltíð.",
+          "audio": "S50.mp3"
+        }
+      ]
+    }
+  }
+}
